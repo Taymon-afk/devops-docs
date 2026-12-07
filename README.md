@@ -1,2 +1,5 @@
 # devops-docs
-Учебная работа по DevOps, Болотаев А. Д.
+
+ПР №9. Болотаев А. Д., ЭФБО-05-24.
+
+Pylint → MkDocs → GitHub Pages. Исходники docs/, результат site/ не хранится в Git.
