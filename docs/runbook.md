@@ -15,3 +15,5 @@ Actions → Publish documentation → Run workflow.
 
 ## Восстановление
 Перед восстановлением изучите [журнал типовых инцидентов](incidents.md).
+
+[Контрольная ссылка](missing-page.md)
